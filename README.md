@@ -6,7 +6,7 @@
 ## Установка
 
 ```bash
-git clone git@github.com:Tkachenko-Denis/best-ml-proj.git
+git clone git@github.com:FedorKomarovskiy/best-ml-proj.git
 cd best-ml-proj
 ```
 
